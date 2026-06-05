@@ -24,7 +24,7 @@ const AboutDialog: React.FC<Props> = (props: Props) => {
             <span className="mr-2">Source code:</span>
             <a
               className="text-primary hover:underline"
-              href="https://linkforge.local"
+              href="https://github.com/PrathmeshNS/LinkForge"
               target="_blank"
               rel="noopener noreferrer"
             >
